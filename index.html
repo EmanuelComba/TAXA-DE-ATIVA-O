@@ -1,8 +1,8 @@
-<!DOCTYPE html>
-<html lang="pt-AO">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html> 
+<html lang="pt-AO"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 <title>FINALIZAR PAGAMENTO</title>
 
 <style>
@@ -10,7 +10,6 @@
     font-family: Sora, sans-serif;
     margin: 0;
     background: #f5f5f5;
-    overflow-x: hidden;
   }
 
   .container {
@@ -22,10 +21,10 @@
   .timer-box {
     background: red;
     color: white;
-    padding: 20px 20px 30px;
+    padding: 20px 20px 10px;
     text-align: center;
     font-weight: bold;
-    border-radius: 10px;
+    border-radius: 0px;
   }
 
   .timer-title {
@@ -37,7 +36,6 @@
     font-size: 36px;
   }
 
-  /* CAIXA COMPLETA VERDE */
   .secure-box {
     margin-top: 12px;
     background: #2ecc71;
@@ -46,10 +44,16 @@
     padding: 15px;
     font-size: 20px;
     font-weight: bold;
-    border-radius: 10px;
+    border-radius: 0px;
   }
 
-  iframe {
+  .image-box img {
+    max-width: 100%;
+    border-radius: 0px;
+  }
+
+  /* IFRAME FULL WIDTH */
+  .full-iframe {
     width: 100%;
     height: 1200px;
     border: none;
@@ -57,35 +61,32 @@
     background: #fff;
   }
 </style>
+
 </head>
 
 <body>
+
 <div class="container">
 
-  <!-- CONTADOR -->
   <div class="timer-box">
     <div class="timer-title">ESSA OFERTA EXPIRA EM:</div>
     <div class="timer-count" id="countdown">30:00</div>
   </div>
 
-  <!-- CAIXA VERDE -->
   <div class="secure-box">
     COMPRA 100% SEGURA
   </div>
 
-  <!-- CHECKOUT ORIGINAL -->
-  <iframe 
-    src="https://www.kintu.org/product/45042c76-b4f7-4e8e-b3db-7a8e7ce729d2"
-    scrolling="no"
-    style="overflow:hidden;"
-  ></iframe>
+</div> <!-- FIM DO CONTAINER -->
 
-</div>
+<!-- IFRAME FULL WIDTH AQUI -->
+<iframe class="full-iframe" 
+        src="https://www.kintu.org/product/45042c76-b4f7-4e8e-b3db-7a8e7ce729d2">
+</iframe>
 
 <script>
   const countdownElement = document.getElementById("countdown");
 
-  // Tempo total: 30 minutos
   const totalTime = 30 * 60;
 
   let endTime = localStorage.getItem("offer_end_time");
